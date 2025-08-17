@@ -1,0 +1,19 @@
+{
+  "name": "javascript-masterclass-zero-to-hero",
+  "version": "1.0.0",
+  "description": "Aprendendo a Programar com JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "lint:write": "prettier . write",
+    "lint:check": "prettier . check",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": "18.20.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
